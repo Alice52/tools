@@ -28,7 +28,7 @@ jobs:
           echo "PROJECT_HOME=$PWD" >> $GITHUB_ENV
 
       - name: Checkout Code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - uses: WillAbides/setup-go-faster@v1.13.0
         with:
